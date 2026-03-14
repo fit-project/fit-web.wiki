@@ -1,4 +1,4 @@
-# macOS Installation
+# First installation on macOS
 
 This video shows the steps required for the first installation of FitWeb on macOS.
 

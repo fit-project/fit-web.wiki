@@ -9,6 +9,4 @@ Steps covered:
 3. Install the mitmproxy certificate
 4. Enable Screen Recording
 
-Installation video:
-
-https://www.youtube.com/watch?v=F7vw2Mnrej4
+Installation video: https://www.youtube.com/watch?v=F7vw2Mnrej4
